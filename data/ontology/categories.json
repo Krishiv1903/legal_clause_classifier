@@ -1,0 +1,76 @@
+{
+    "categories": [
+        {
+            "name": "Acceptance",
+            "description": "Clauses describing acceptance, agreement, consent to or formation of the terms."
+        },
+        {
+            "name": "Account",
+            "description": "Clauses concerning account creation, registration, eligibility, account information and account requirements."
+        },
+        {
+            "name": "User Obligations",
+            "description": "Clauses defining actions users must perform, prohibited activities, misuse, unauthorized access or compliance duties."
+        },
+        {
+            "name": "Payments",
+            "description": "Clauses concerning fees, invoices, subscriptions, payment obligations and payment terms."
+        },
+        {
+            "name": "Refunds",
+            "description": "Clauses concerning refunds, cancellations, reimbursements and refund eligibility."
+        },
+        {
+            "name": "Data Collection",
+            "description": "Clauses describing collection or acquisition of personal information or other user data."
+        },
+        {
+            "name": "Data Processing",
+            "description": "Clauses describing how collected personal information or user data is used, processed or analyzed."
+        },
+        {
+            "name": "Data Sharing",
+            "description": "Clauses describing disclosure, transfer or sharing of personal information with third parties, affiliates or service providers."
+        },
+        {
+            "name": "Data Retention",
+            "description": "Clauses describing how long personal information or other data is stored or retained."
+        },
+        {
+            "name": "Data Security",
+            "description": "Clauses concerning security measures, safeguards, protection or unauthorized access to data."
+        },
+        {
+            "name": "Privacy Rights",
+            "description": "Clauses concerning user rights relating to personal data, including access, correction, deletion or withdrawal of consent."
+        },
+        {
+            "name": "Cookies and Tracking",
+            "description": "Clauses concerning cookies, tracking technologies, analytics, advertising identifiers or similar technologies."
+        },
+        {
+            "name": "Intellectual Property",
+            "description": "Clauses concerning copyrights, trademarks, ownership, licenses and intellectual property rights."
+        },
+        {
+            "name": "User Content",
+            "description": "Clauses concerning content uploaded, submitted, posted or otherwise provided by users."
+        },
+        {
+            "name": "Termination",
+            "description": "Clauses concerning termination, suspension or disabling of accounts or services."
+        },
+        {
+            "name": "Limitation of Liability",
+            "description": "Clauses limiting the legal or financial liability of the service provider."
+        },
+        {
+            "name": "Dispute Resolution",
+            "description": "Clauses concerning disputes, arbitration, courts, jurisdiction or dispute resolution procedures."
+        },
+        {
+            "name": "Changes to Terms",
+            "description": "Clauses concerning modification, updating or amendment of terms, policies or agreements."
+        }
+    ]
+}

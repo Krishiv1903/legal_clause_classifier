@@ -1,0 +1,51 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local environment variables
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# Packaging and build output
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Downloaded model/cache data
+.cache/
+.huggingface/
+/data/datasets/FSDK/Frida_FB_analysis.csv
+/data/datasets/OPP-115/original_policies/
+
+# Generated project artifacts
+/data/legal_graph.json
+/data/dataset_vector_store/
+/data/vector_store/
+/data/ml_model/
+/data/output/

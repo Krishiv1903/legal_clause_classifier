@@ -1,0 +1,255 @@
+{
+    "document_id": "OTT_TERMS_001",
+    "title": "StreamSphere - Sample Terms of Service and Privacy Policy",
+    "source": "https://example.com/streamsphere/terms",
+    "version": "1.0",
+    "metadata": {
+        "company": "StreamSphere Entertainment Pvt. Ltd.",
+        "country": "India",
+        "language": "English",
+        "document_type": "OTT Terms of Service and Privacy Policy",
+        "note": "Fictional test document. These clauses are synthetic and are not copied from any real OTT provider."
+    },
+    "clauses": [
+        {
+            "id": "OTT001",
+            "section": "Acceptance",
+            "text": "By registering for or accessing StreamSphere, you agree to be bound by these Terms of Service and our Privacy Policy."
+        },
+        {
+            "id": "OTT002",
+            "section": "Eligibility",
+            "text": "You must be at least 18 years old to create an account independently. A parent or legal guardian must create and supervise an account used by a minor."
+        },
+        {
+            "id": "OTT003",
+            "section": "Account Registration",
+            "text": "You must provide a valid email address, mobile number, and other requested information when creating your account."
+        },
+        {
+            "id": "OTT004",
+            "section": "Account Security",
+            "text": "You are responsible for maintaining the confidentiality of your password and for all activity performed through your account."
+        },
+        {
+            "id": "OTT005",
+            "section": "Account Sharing",
+            "text": "Your subscription may be used only by members of your household, subject to the number of simultaneous streams included in your plan."
+        },
+        {
+            "id": "OTT006",
+            "section": "Subscription Plans",
+            "text": "StreamSphere offers monthly and annual subscription plans with different content libraries, video quality settings, and device limits."
+        },
+        {
+            "id": "OTT007",
+            "section": "Payments",
+            "text": "Subscription fees are charged in advance at the beginning of each billing period using the payment method selected during registration."
+        },
+        {
+            "id": "OTT008",
+            "section": "Automatic Renewal",
+            "text": "Unless you cancel before the end of the current billing period, your subscription will automatically renew and the applicable fee will be charged."
+        },
+        {
+            "id": "OTT009",
+            "section": "Price Changes",
+            "text": "We may change subscription prices by giving you advance notice. The revised price will apply from your next billing period."
+        },
+        {
+            "id": "OTT010",
+            "section": "Taxes",
+            "text": "You are responsible for applicable taxes, duties, or government levies associated with your subscription where these are not included in the displayed price."
+        },
+        {
+            "id": "OTT011",
+            "section": "Refunds",
+            "text": "Subscription fees are generally non-refundable once a billing period has started, except where a refund is required by applicable law or expressly approved by StreamSphere."
+        },
+        {
+            "id": "OTT012",
+            "section": "Cancellation",
+            "text": "You may cancel your subscription at any time through the account settings page. Cancellation prevents the next renewal but does not normally provide a refund for the remaining days in the current billing period."
+        },
+        {
+            "id": "OTT013",
+            "section": "Content Availability",
+            "text": "Movies, television shows, and other content may be added, removed, or made unavailable in a particular region because of licensing restrictions."
+        },
+        {
+            "id": "OTT014",
+            "section": "Content Recommendations",
+            "text": "We analyze your viewing history, searches, watchlist, ratings, and interactions to recommend titles that may be relevant to your interests."
+        },
+        {
+            "id": "OTT015",
+            "section": "Personal Data Collection",
+            "text": "We collect account details, contact information, subscription history, payment status, device identifiers, IP addresses, and information about how you use the service."
+        },
+        {
+            "id": "OTT016",
+            "section": "Viewing Activity",
+            "text": "We record the titles you watch, the duration of playback, search queries, playback errors, and interactions with content to operate and improve the platform."
+        },
+        {
+            "id": "OTT017",
+            "section": "Data Processing",
+            "text": "We process your personal information to authenticate your account, deliver video streams, process payments, personalize recommendations, prevent fraud, and provide customer support."
+        },
+        {
+            "id": "OTT018",
+            "section": "Third-Party Sharing",
+            "text": "We may share limited personal information with payment processors, cloud hosting providers, analytics vendors, and customer support partners that perform services on our behalf."
+        },
+        {
+            "id": "OTT019",
+            "section": "Advertising Partners",
+            "text": "On plans that include advertising, we may share device identifiers and advertising interaction data with advertising partners to measure campaign performance and limit repeated advertisements."
+        },
+        {
+            "id": "OTT020",
+            "section": "International Transfers",
+            "text": "Your information may be processed or stored on servers located outside your state or country, subject to appropriate safeguards required by applicable data protection laws."
+        },
+        {
+            "id": "OTT021",
+            "section": "Data Retention",
+            "text": "We retain account and subscription records for as long as your account remains active and for a reasonable period afterward where necessary for legal, accounting, security, or dispute-resolution purposes."
+        },
+        {
+            "id": "OTT022",
+            "section": "Deletion",
+            "text": "You may request deletion of your account and associated personal information through the privacy settings page, subject to information we are legally required or permitted to retain."
+        },
+        {
+            "id": "OTT023",
+            "section": "Privacy Rights",
+            "text": "Depending on applicable law, you may request access to, correction of, or deletion of your personal information and may raise a grievance through our designated privacy contact."
+        },
+        {
+            "id": "OTT024",
+            "section": "Cookies and Tracking",
+            "text": "We use cookies, pixels, and similar technologies to keep you signed in, remember preferences, understand service usage, and measure advertising performance."
+        },
+        {
+            "id": "OTT025",
+            "section": "Data Security",
+            "text": "We use access controls, encryption in transit, and security monitoring designed to protect personal information against unauthorized access, alteration, or disclosure."
+        },
+        {
+            "id": "OTT026",
+            "section": "User Content",
+            "text": "If you submit reviews, ratings, comments, or profile images, you grant StreamSphere a non-exclusive, worldwide, royalty-free license to host, display, and distribute that material in connection with the service."
+        },
+        {
+            "id": "OTT027",
+            "section": "Prohibited Conduct",
+            "text": "You must not download, copy, record, redistribute, publicly perform, or commercially exploit StreamSphere content without written authorization."
+        },
+        {
+            "id": "OTT028",
+            "section": "Intellectual Property",
+            "text": "All platform software, branding, artwork, video content, and related materials are owned by StreamSphere or its licensors and are protected by applicable intellectual property laws."
+        },
+        {
+            "id": "OTT029",
+            "section": "Technical Restrictions",
+            "text": "You must not bypass digital rights management, reverse engineer the application, interfere with playback controls, or attempt to access restricted systems or content."
+        },
+        {
+            "id": "OTT030",
+            "section": "Service Availability",
+            "text": "We do not guarantee uninterrupted or error-free access and may temporarily suspend parts of the service for maintenance, upgrades, or security reasons."
+        },
+        {
+            "id": "OTT031",
+            "section": "Account Suspension",
+            "text": "We may suspend or terminate your account if you violate these Terms, engage in fraudulent activity, share credentials in breach of your plan, or create a security risk."
+        },
+        {
+            "id": "OTT032",
+            "section": "Termination by User",
+            "text": "You may stop using StreamSphere and close your account through the account settings page, subject to any outstanding payment obligations."
+        },
+        {
+            "id": "OTT033",
+            "section": "Limitation of Liability",
+            "text": "To the maximum extent permitted by law, StreamSphere will not be liable for indirect, incidental, special, or consequential losses arising from your use of the service."
+        },
+        {
+            "id": "OTT034",
+            "section": "Liability Cap",
+            "text": "To the extent permitted by applicable law, our total aggregate liability for claims relating to the service will not exceed the subscription fees paid by you during the three months preceding the event giving rise to the claim."
+        },
+        {
+            "id": "OTT035",
+            "section": "Indemnification",
+            "text": "You agree to indemnify StreamSphere against third-party claims, losses, and reasonable expenses arising from your unlawful use of the service or your violation of these Terms."
+        },
+        {
+            "id": "OTT036",
+            "section": "Changes to Terms",
+            "text": "We may update these Terms from time to time by publishing a revised version on the platform and notifying you through the application or your registered email address."
+        },
+        {
+            "id": "OTT037",
+            "section": "Dispute Resolution",
+            "text": "You should first contact our customer support team to attempt an informal resolution of any dispute relating to your subscription or use of the service."
+        },
+        {
+            "id": "OTT038",
+            "section": "Governing Law",
+            "text": "These Terms are governed by the laws of India, and courts having jurisdiction in New Delhi will have jurisdiction over disputes, subject to applicable consumer protection laws."
+        },
+        {
+            "id": "OTT039",
+            "section": "Grievance Redressal",
+            "text": "Privacy complaints may be submitted to our Grievance Officer using the contact details published in the Privacy Policy, and we will respond within the timelines required by applicable law."
+        },
+        {
+            "id": "OTT040",
+            "section": "Children's Privacy",
+            "text": "We do not knowingly create independent accounts for children below the permitted age and may take steps to remove information collected from a child where required by applicable law."
+        },
+        {
+            "id": "OTT041",
+            "section": "Parental Controls",
+            "text": "The account holder can enable a profile PIN and content maturity restrictions to limit access to titles that may be unsuitable for children."
+        },
+        {
+            "id": "OTT042",
+            "section": "Offline Downloads",
+            "text": "Eligible subscribers may temporarily download selected titles for offline viewing within the application, but downloaded files cannot be copied, exported, or retained after the license period expires."
+        },
+        {
+            "id": "OTT043",
+            "section": "Device Management",
+            "text": "We collect device type, operating system, application version, and device registration information to enforce device limits, troubleshoot playback, and protect accounts."
+        },
+        {
+            "id": "OTT044",
+            "section": "Promotional Communications",
+            "text": "We may send service announcements and subscription-related messages, while promotional messages may be managed through the communication preferences available in your account."
+        },
+        {
+            "id": "OTT045",
+            "section": "Third-Party Services",
+            "text": "The application may contain links to third-party websites or services, and StreamSphere is not responsible for their content, privacy practices, or availability."
+        },
+        {
+            "id": "OTT046",
+            "section": "Force Majeure",
+            "text": "We will not be responsible for delays or failures caused by events beyond our reasonable control, including natural disasters, network outages, government actions, or widespread infrastructure failures."
+        },
+        {
+            "id": "OTT047",
+            "section": "Severability",
+            "text": "If any provision of these Terms is held invalid or unenforceable, the remaining provisions will continue to apply to the extent permitted by law."
+        },
+        {
+            "id": "OTT048",
+            "section": "Entire Agreement",
+            "text": "These Terms and the Privacy Policy constitute the agreement between you and StreamSphere concerning use of the platform and replace prior agreements on the same subject."
+        }
+    ]
+}
